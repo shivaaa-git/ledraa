@@ -10,7 +10,7 @@
 <div class="relative flex h-full flex-col gap-2 overflow-y-auto p-5 font-sans">
 	<div class="flex items-center gap-2 text-xs text-zinc-400">
 		<span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
-		Case Intake in progress...
+		Client Data Intake in progress...
 	</div>
 
 	<div class="grid grid-cols-2 gap-2.5">
@@ -27,23 +27,23 @@
 			<div class="mt-0.5 h-7 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1 text-[11px] text-zinc-600">+91 xxxx-nnnnnn</div>
 		</div>
 		<div class="field col-span-2 sm:col-span-1" style="animation-delay: 0.4s">
-			<span class="text-[10px] font-medium text-zinc-500">Case Type</span>
-			<div class="mt-0.5 h-7 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1 text-[11px] text-zinc-500">Civil Litigation</div>
+			<span class="text-[10px] font-medium text-zinc-500">Industry / Sector</span>
+			<div class="mt-0.5 h-7 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1 text-[11px] text-zinc-500">Manufacturing & Retail</div>
 		</div>
 		<div class="field col-span-2 sm:col-span-1" style="animation-delay: 0.55s">
 			<span class="text-[10px] font-medium text-zinc-500">Filing Date</span>
 			<div class="mt-0.5 h-7 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1 text-[11px] text-zinc-500">2026-06-15</div>
 		</div>
 		<div class="field col-span-2 sm:col-span-1" style="animation-delay: 0.65s">
-			<span class="text-[10px] font-medium text-zinc-500">Practice Area</span>
-			<div class="mt-0.5 h-7 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1 text-[11px] text-zinc-500">Corporate / Commercial</div>
+			<span class="text-[10px] font-medium text-zinc-500">Registration Type</span>
+			<div class="mt-0.5 h-7 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1 text-[11px] text-zinc-500">Regular GSTIN</div>
 		</div>
 	</div>
 
 	<div class="field" style="animation-delay: 0.8s">
-		<span class="text-[10px] font-medium text-zinc-500">Case Description</span>
+		<span class="text-[10px] font-medium text-zinc-500">Task Description</span>
 		<div class="mt-0.5 h-12 rounded-md border border-white/10 bg-zinc-800/50 px-3 py-1.5 text-[11px] leading-relaxed text-zinc-500">
-			Breach of contract claim arising from failure to deliver goods per agreement dated...
+			Processing monthly B2B and B2C sales registers for GSTR-1 and reconciling ITC with GSTR-2B...
 		</div>
 	</div>
 
@@ -53,8 +53,8 @@
 			<svg viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-emerald-400"><path d="M9.25 13.25a.75.75 0 0 0 1.5 0V4.636l2.955 3.129a.75.75 0 0 0 1.09-1.03l-4.25-4.5a.75.75 0 0 0-1.09 0l-4.25 4.5a.75.75 0 1 0 1.09 1.03L9.25 4.636V13.25Z"/><path d="M3.5 12.75a.75.75 0 0 0-1.5 0v2.5A2.75 2.75 0 0 0 4.75 18h10.5A2.75 2.75 0 0 0 18 15.25v-2.5a.75.75 0 0 0-1.5 0v2.5c0 .69-.56 1.25-1.25 1.25H4.75c-.69 0-1.25-.56-1.25-1.25v-2.5Z"/></svg>
 			<span class="text-[10px] text-emerald-400/70">Drop files or click to upload</span>
 			<div class="flex flex-wrap gap-1.5">
-				<span class="rounded bg-zinc-800/80 px-2 py-0.5 text-[9px] text-zinc-400">complaint.pdf</span>
-				<span class="rounded bg-zinc-800/80 px-2 py-0.5 text-[9px] text-zinc-400">exhibit_a.docx</span>
+				<span class="rounded bg-zinc-800/80 px-2 py-0.5 text-[9px] text-zinc-400">sales_register_june.xlsx</span>
+				<span class="rounded bg-zinc-800/80 px-2 py-0.5 text-[9px] text-zinc-400">purchase_invoices.pdf</span>
 			</div>
 		</div>
 	</div>

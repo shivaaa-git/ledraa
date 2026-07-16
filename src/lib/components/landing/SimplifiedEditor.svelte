@@ -50,8 +50,9 @@
 			<a
 				href="/join-waitlist"
 				class="rounded-md bg-white px-3 py-1 text-xs font-medium text-black transition hover:bg-zinc-200"
+				style="color: black;"
 			>
-				Try LegalHand now
+				Try Ledra now
 			</a>
 		</div>
 	</div>

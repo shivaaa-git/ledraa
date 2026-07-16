@@ -139,9 +139,9 @@
 						<div class="mt-1.5 rounded-lg border border-violet-500/10 bg-violet-500/5 p-2 font-mono text-[9px] leading-relaxed">
 							<div class="text-zinc-300">IN THE HIGH COURT OF DELHI</div>
 							<div class="mt-0.5 text-zinc-500">CS(OS) No. ____ of 2026</div>
-							<div class="mt-0.5 text-zinc-200">John Doe <span class="text-zinc-500">...Plaintiff</span></div>
+							<div class="mt-0.5 text-zinc-200">John Doe <span class="text-zinc-500">...Assessee</span></div>
 							<div class="mt-0.5 text-zinc-200">Versus</div>
-							<div class="mt-0.5 text-zinc-200">Acme Corporation <span class="text-zinc-500">...Defendant</span></div>
+							<div class="mt-0.5 text-zinc-200">Acme Corporation <span class="text-zinc-500">...Assessing Officer (AO)</span></div>
 							<div class="mt-1 italic text-zinc-500">Application under Order XIII-A CPC seeking</div>
 							<div class="italic text-zinc-500">summary judgment for breach of §3.1</div>
 							<div class="mt-1 text-zinc-600"><span class="blink">|</span></div>

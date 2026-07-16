@@ -14,7 +14,7 @@
 			<div class="chat-user">
 				<div class="text-[10px] text-zinc-500">You</div>
 				<div class="mt-0.5 rounded-lg rounded-tl-none bg-blue-500/15 px-2.5 py-1.5 text-[10px] leading-relaxed text-zinc-200">
-					Draft a summary judgment application under Order XIII-A CPC for Delhi High Court based on the intake case
+					Draft a response to a Section 143(1) intimation regarding a mismatch in Chapter VI-A deductions based on the uploaded Form 16.
 				</div>
 			</div>
 			<div class="chat-thinking" style="animation-delay: 0.9s">
@@ -38,14 +38,14 @@
 					<span class="text-blue-300">Agent</span>
 				</div>
 				<div class="mt-0.5 rounded-lg rounded-tl-none bg-zinc-800/60 px-2.5 py-1.5 text-[10px] leading-relaxed text-zinc-300">
-					Application drafted. Retrieved (2025) SCC OnLine Del 4567 and 2 other authorities. Jurisdiction filter applied for Delhi HC commercial division.
+					Draft completed. Cross-referenced Section 143(1)(a) adjustments. Applied relevant ITAT precedents...
 				</div>
 			</div>
 
 			<div class="chat-user" style="animation-delay: 2.8s">
 				<div class="text-[10px] text-zinc-500">You</div>
 				<div class="mt-0.5 rounded-lg rounded-tl-none bg-blue-500/15 px-2.5 py-1.5 text-[10px] leading-relaxed text-zinc-200">
-					Add detailed breach allegations with specific dates from the case file
+					Add detailed breakdown of the 80C investments with specific payment dates...
 				</div>
 			</div>
 			<div class="chat-thinking" style="animation-delay: 3.4s">
@@ -76,7 +76,7 @@
 			<div class="chat-user" style="animation-delay: 5.2s">
 				<div class="text-[10px] text-zinc-500">You</div>
 				<div class="mt-0.5 rounded-lg rounded-tl-none bg-blue-500/15 px-2.5 py-1.5 text-[10px] leading-relaxed text-zinc-200">
-					Include prayer for damages ₹50,00,000 with supporting legal submissions
+					Include a request for rectification under section 154 along with the supporting investment proofs.
 				</div>
 			</div>
 			<div class="chat-thinking" style="animation-delay: 5.8s">
@@ -138,7 +138,7 @@
 	<div class="flex flex-1 flex-col">
 		<div class="flex items-center gap-2 border-b border-white/10 px-3 py-2 text-xs text-zinc-400">
 			<svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5 text-blue-400"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z"/><path d="M14 2v6h6"/></svg>
-			IA_Summary_Judgment_Delhi_HC_v3.docx
+			Reply_Sec143_1_Assessment.docx
 			<span class="ml-auto flex items-center gap-1 text-[9px] text-emerald-400">
 				<span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
 				AI Drafting Active
@@ -149,25 +149,25 @@
 			<div class="line mt-1 text-zinc-400" style="animation-delay: 0.1s">CS(OS) No. 1234 of 2026</div>
 			<div class="line mt-1 text-zinc-400" style="animation-delay: 0.15s">___________________________________________</div>
 			<div class="line mt-1.5 text-zinc-200" style="animation-delay: 0.2s">Sh. John Doe</div>
-			<div class="line text-zinc-500" style="animation-delay: 0.25s">&nbsp;&nbsp;&nbsp;...Plaintiff</div>
+			<div class="line text-zinc-500" style="animation-delay: 0.25s">&nbsp;&nbsp;&nbsp;...Assessee</div>
 			<div class="line mt-1 text-zinc-200" style="animation-delay: 0.3s">Versus</div>
 			<div class="line mt-1 text-zinc-200" style="animation-delay: 0.35s">M/s Acme Corporation</div>
-			<div class="line text-zinc-500" style="animation-delay: 0.4s">&nbsp;&nbsp;&nbsp;...Defendant</div>
+			<div class="line text-zinc-500" style="animation-delay: 0.4s">&nbsp;&nbsp;&nbsp;...Assessing Officer (AO)</div>
 			<div class="line mt-1 text-zinc-400" style="animation-delay: 0.45s">___________________________________________</div>
 
 			<div class="line mt-1 text-zinc-300" style="animation-delay: 0.5s">I.A. No. 4567 of 2026</div>
-			<div class="line mt-1 text-zinc-300 font-medium" style="animation-delay: 0.55s">APPLICATION UNDER ORDER XIII-A RULES 2 AND 3</div>
+			<div class="line mt-1 text-zinc-300 font-medium" style="animation-delay: 0.55s">REPLY TO INTIMATION UNDER SECTION 143(1) OF THE INCOME TAX ACT, 1961</div>
 			<div class="line text-zinc-300 font-medium" style="animation-delay: 0.6s">OF THE CODE OF CIVIL PROCEDURE, 1908 SEEKING</div>
 			<div class="line text-zinc-300 font-medium" style="animation-delay: 0.65s">SUMMARY JUDGMENT IN FAVOUR OF THE PLAINTIFF</div>
 
 			<div class="line mt-1.5 text-zinc-300 font-medium italic" style="animation-delay: 0.7s">MOST RESPECTFULLY SHOWETH:</div>
 
-			<div class="line mt-1 text-zinc-400" style="animation-delay: 0.75s">1. The Plaintiff above-named most humbly</div>
+			<div class="line mt-1 text-zinc-400" style="animation-delay: 0.75s">1. The Assessee above-named most humbly</div>
 			<div class="line text-zinc-400" style="animation-delay: 0.8s">&nbsp;&nbsp;&nbsp;submits as under:</div>
 
 			<div class="line-add mt-1" style="animation-delay: 1s">
 				<div class="diff-gutter"></div>
-				<div class="diff-content bg-emerald-500/10">2. That the Plaintiff and Defendant entered</div>
+				<div class="diff-content bg-emerald-500/10">2. That the Assessee and Assessing Officer (AO) entered</div>
 			</div>
 			<div class="line-add" style="animation-delay: 1.05s">
 				<div class="diff-gutter"></div>
@@ -175,7 +175,7 @@
 			</div>
 			<div class="line-add" style="animation-delay: 1.1s">
 				<div class="diff-gutter"></div>
-				<div class="diff-content bg-emerald-500/10">&nbsp;&nbsp;&nbsp;Defendant agreed to supply 500 units of</div>
+				<div class="diff-content bg-emerald-500/10">&nbsp;&nbsp;&nbsp;Assessing Officer (AO) agreed to supply 500 units of</div>
 			</div>
 			<div class="line-add" style="animation-delay: 1.15s">
 				<div class="diff-gutter"></div>
@@ -188,12 +188,12 @@
 			</div>
 			<div class="line-rem" style="animation-delay: 1.25s">
 				<div class="diff-gutter-rem"></div>
-				<div class="diff-content text-zinc-600 line-through">Plaintiff alleges breach without specificity</div>
+				<div class="diff-content text-zinc-600 line-through">Assessee alleges breach without specificity</div>
 			</div>
 
 			<div class="line-add mt-1" style="animation-delay: 1.5s">
 				<div class="diff-gutter"></div>
-				<div class="diff-content bg-emerald-500/10">3. That the Defendant failed to deliver the</div>
+				<div class="diff-content bg-emerald-500/10">3. That the Assessing Officer (AO) failed to deliver the</div>
 			</div>
 			<div class="line-add" style="animation-delay: 1.55s">
 				<div class="diff-gutter"></div>
@@ -214,7 +214,7 @@
 			</div>
 			<div class="line-add" style="animation-delay: 2.1s">
 				<div class="diff-gutter"></div>
-				<div class="diff-content bg-emerald-500/10">&nbsp;&nbsp;&nbsp;the Defendant has no real prospect of</div>
+				<div class="diff-content bg-emerald-500/10">&nbsp;&nbsp;&nbsp;the Assessing Officer (AO) has no real prospect of</div>
 			</div>
 			<div class="line-add" style="animation-delay: 2.15s">
 				<div class="diff-gutter"></div>
@@ -247,11 +247,11 @@
 			</div>
 			<div class="line-add" style="animation-delay: 2.8s">
 				<div class="diff-gutter"></div>
-				<div class="diff-content bg-emerald-500/10">judgment in favour of the Plaintiff and</div>
+				<div class="diff-content bg-emerald-500/10">judgment in favour of the Assessee and</div>
 			</div>
 			<div class="line-add" style="animation-delay: 2.85s">
 				<div class="diff-gutter"></div>
-				<div class="diff-content bg-emerald-500/10">against the Defendant, along with costs</div>
+				<div class="diff-content bg-emerald-500/10">against the Assessing Officer (AO), along with costs</div>
 			</div>
 			<div class="line-add" style="animation-delay: 2.9s">
 				<div class="diff-gutter"></div>
@@ -268,7 +268,7 @@
 
 			<div class="mt-1 flex items-center gap-1.5 text-[9px] text-zinc-500">
 				<span class="inline-block h-2.5 w-px animate-blink bg-zinc-300"></span>
-				AI generated — 486 words, 3 authorities cited, CPC compliant
+				AI generated — 486 words, 3 ITAT precedents cited, IT Act compliant
 			</div>
 		</div>
 	</div>

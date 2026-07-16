@@ -1,17 +1,20 @@
 import { json } from '@sveltejs/kit';
 import { db } from '$lib/server/db';
-import { waitlist } from '$lib/server/db/schema';
+import { waitlistEmails } from '$lib/server/db/schema';
 import type { RequestHandler } from './$types';
 
 export const POST: RequestHandler = async ({ request }) => {
 	try {
-		const { email } = await request.json();
+		const { email, noticeType } = await request.json();
 
 		if (!email || typeof email !== 'string' || !email.includes('@')) {
 			return json({ error: 'Valid email is required' }, { status: 400 });
 		}
 
-		await db.insert(waitlist).values({ email });
+		await db.insert(waitlistEmails).values({ 
+			email, 
+			noticeType: noticeType || 'Unknown' 
+		});
 
 		return json({ success: true });
 	} catch (error: any) {

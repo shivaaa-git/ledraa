@@ -147,24 +147,21 @@
 									</li>
 								{/each}
 							</ul>
-							<button
-								type="button"
-								class="mt-2 inline-flex min-h-[44px] w-fit items-center gap-1.5 rounded-md bg-white px-4 py-2.5 text-sm font-medium text-black transition hover:bg-zinc-200"
-							>
-								{feature.cta}
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									viewBox="0 0 20 20"
-									fill="currentColor"
-									class="h-4 w-4"
-								>
-									<path
-										fill-rule="evenodd"
-										d="M3 10a.75.75 0 0 1 .75-.75h10.19l-3.97-3.97a.75.75 0 1 1 1.06-1.06l5.25 5.25a.75.75 0 0 1 0 1.06l-5.25 5.25a.75.75 0 1 1-1.06-1.06l3.97-3.97H3.75A.75.75 0 0 1 3 10Z"
-										clip-rule="evenodd"
-									/>
-								</svg>
-							</button>
+							{#if feature.title === 'ITD Notice Replies'}
+								<a href="/draft-reply" class="mt-2 inline-flex min-h-[44px] w-fit items-center gap-1.5 rounded-md bg-white px-4 py-2.5 text-sm font-medium text-black transition hover:bg-zinc-200" style="color: black;">
+									{feature.cta}
+									<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+										<path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.19l-3.97-3.97a.75.75 0 1 1 1.06-1.06l5.25 5.25a.75.75 0 0 1 0 1.06l-5.25 5.25a.75.75 0 1 1-1.06-1.06l3.97-3.97H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" />
+									</svg>
+								</a>
+							{:else}
+								<button type="button" class="mt-2 inline-flex min-h-[44px] w-fit items-center gap-1.5 rounded-md bg-white px-4 py-2.5 text-sm font-medium text-black transition hover:bg-zinc-200" style="color: black;">
+									{feature.cta}
+									<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+										<path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.19l-3.97-3.97a.75.75 0 1 1 1.06-1.06l5.25 5.25a.75.75 0 0 1 0 1.06l-5.25 5.25a.75.75 0 1 1-1.06-1.06l3.97-3.97H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" />
+									</svg>
+								</button>
+							{/if}
 						</div>
 						<div class="flex w-full items-center p-4 lg:w-8/12 lg:p-6">
 							<SimplifiedEditor fileName={feature.docName} variant={feature.variant} />
