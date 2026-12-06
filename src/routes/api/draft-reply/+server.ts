@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { NVIDIA_API_KEY } from '$env/static/private';
+import { env } from '$env/dynamic/private';
 
 // ─────────────────────────────────────────────────────────────
 // Ledra — Notice Reply drafting endpoint (ITD + GST)
@@ -332,6 +332,7 @@ export const POST: RequestHandler = async ({ request }) => {
 			);
 		}
 
+		const NVIDIA_API_KEY = env.NVIDIA_API_KEY;
 		if (!NVIDIA_API_KEY) {
 			return json(
 				{ error: 'Server is missing NVIDIA_API_KEY. Add it to your .env file.' },
