@@ -91,10 +91,6 @@
 		activeMenu = activeMenu === name ? null : name;
 	}
 
-	function closeMenus() {
-		activeMenu = null;
-	}
-
 	$effect(() => {
 		function onClick(e: MouseEvent) {
 			if (activeMenu && !(e.target as HTMLElement)?.closest('[data-menu-wrap]')) {
@@ -157,7 +153,7 @@
 		document.execCommand('fontSize', false, '7');
 		const fonts = editorRef.querySelectorAll('font[size="7"]');
 		if (fonts.length > 0) {
-			const ft = fonts[fonts.length - 1];
+			const ft = fonts[fonts.length - 1] as HTMLElement;
 			ft.removeAttribute('size');
 			ft.style.fontSize = el.value + 'px';
 		}
@@ -527,7 +523,7 @@
 					<div class="shrink-0" style="width:16px;"></div>
 					<div class="relative flex-1">
 						<div class="mx-auto flex h-3 max-w-3xl items-end border-x border-white/5">
-							{#each Array(64) as _, i}
+							{#each Array.from({ length: 64 }, (_, i) => i) as i (i)}
 								<div class="flex flex-1 items-end justify-center">
 									<div class="w-px {i % 5 === 0 ? 'h-2 bg-zinc-500' : i % 5 === 2 ? 'h-1.5 bg-zinc-600' : 'h-1 bg-zinc-600/60'}"></div>
 								</div>
@@ -542,7 +538,7 @@
 			<div class="flex flex-1 overflow-hidden">
 				<!-- Vertical margin ruler (left edge) -->
 				<div class="shrink-0 select-none border-r border-white/5 bg-zinc-900/40" style="width:16px;">
-					{#each Array(120) as _, i}
+					{#each Array.from({ length: 120 }, (_, i) => i) as i (i)}
 						<div class="flex h-3 items-start justify-end pr-px">
 							<div class="{i % 5 === 0 ? 'w-2 bg-zinc-500' : i % 5 === 2 ? 'w-1.5 bg-zinc-600' : 'w-1 bg-zinc-600/60'} h-px"></div>
 						</div>
@@ -627,7 +623,7 @@
 								<span class="font-medium">Thought {m.duration}</span>
 							</div>
 							<div class="space-y-0.5 font-mono text-[11px] leading-relaxed text-zinc-500">
-								{#each m.items as item, i}
+								{#each m.items as item (item)}
 									<div class="truncate">· {item}</div>
 								{/each}
 							</div>

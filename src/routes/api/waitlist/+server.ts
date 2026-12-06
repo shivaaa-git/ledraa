@@ -17,9 +17,9 @@ export const POST: RequestHandler = async ({ request }) => {
 		});
 
 		return json({ success: true });
-	} catch (error: any) {
+	} catch (error: unknown) {
 		// Postgres unique constraint violation
-		if (error.code === '23505') { 
+		if (typeof error === 'object' && error !== null && (error as { code?: string }).code === '23505') { 
 			// We can consider this a success since they are already on the list
 			return json({ success: true, message: 'Already on the waitlist' });
 		}

@@ -102,7 +102,7 @@
 					}
 				}
 			}
-		} catch (e) {
+		} catch {
 			errorMsg = 'Network error. Please check your connection and try again.';
 		} finally {
 			loading = false;
@@ -157,7 +157,7 @@
 				const data = await res.json();
 				errorMsg = data.error || 'Failed to save email. Please try again.';
 			}
-		} catch (err) {
+		} catch {
 			errorMsg = 'Network error while saving email.';
 		}
 	}

@@ -40,24 +40,27 @@
 	}
 
 	$effect(() => {
-		if (!isDragging || !dragStartWinRect || !dragStartOuterRect) return;
+		const winRect = dragStartWinRect;
+		const outerStart = dragStartOuterRect;
+		if (!isDragging || !winRect || !outerStart) return;
 		function onMove(e: PointerEvent) {
+			if (!winRect || !outerStart) return;
 			const outerRect = outerRef.getBoundingClientRect();
 			const dx = e.clientX - dragStartMouseX;
 			const dy = e.clientY - dragStartMouseY;
-			const flexCenterOffX = dragStartWinRect.left - dragStartWinX - dragStartOuterRect.left;
-			const flexCenterOffY = dragStartWinRect.top - dragStartWinY - dragStartOuterRect.top;
+			const flexCenterOffX = winRect.left - dragStartWinX - outerStart.left;
+			const flexCenterOffY = winRect.top - dragStartWinY - outerStart.top;
 			const flexCenterX = outerRect.left + flexCenterOffX;
 			const flexCenterY = outerRect.top + flexCenterOffY;
 			let newLeft = flexCenterX + dragStartWinX + dx;
 			let newTop = flexCenterY + dragStartWinY + dy;
 			newLeft = Math.max(
 				outerRect.left,
-				Math.min(outerRect.right - dragStartWinRect.width, newLeft)
+				Math.min(outerRect.right - winRect.width, newLeft)
 			);
 			newTop = Math.max(
 				outerRect.top,
-				Math.min(outerRect.bottom - dragStartWinRect.height, newTop)
+				Math.min(outerRect.bottom - winRect.height, newTop)
 			);
 			winX = newLeft - flexCenterX;
 			winY = newTop - flexCenterY;
@@ -110,15 +113,17 @@
 	}
 
 	$effect(() => {
-		if (!isStartDragging || !startDragRect) return;
+		const startRect = startDragRect;
+		if (!isStartDragging || !startRect) return;
 		function onMove(e: PointerEvent) {
+			if (!startRect) return;
 			const pRect = startWinRef.parentElement!.getBoundingClientRect();
 			const dx = e.clientX - startDragMouseX;
 			const dy = e.clientY - startDragMouseY;
 			let newLeft = pRect.left + startDragWinX + dx;
 			let newTop = pRect.top + startDragWinY + dy;
-			newLeft = Math.max(pRect.left, Math.min(pRect.right - startDragRect.width, newLeft));
-			newTop = Math.max(pRect.top, Math.min(pRect.bottom - startDragRect.height, newTop));
+			newLeft = Math.max(pRect.left, Math.min(pRect.right - startRect.width, newLeft));
+			newTop = Math.max(pRect.top, Math.min(pRect.bottom - startRect.height, newTop));
 			startWinX = newLeft - pRect.left;
 			startWinY = newTop - pRect.top;
 		}

@@ -37,7 +37,7 @@
 			<p class="mt-4 text-lg text-zinc-400">Start free, scale as you grow. No hidden fees, no surprise bills.</p>
 		</div>
 		<div class="mt-16 grid gap-8 lg:grid-cols-3">
-			{#each plans as plan, i}
+			{#each plans as plan (plan.name)}
 				<div class="relative flex flex-col rounded-xl border {plan.featured ? 'border-violet-500/40 bg-zinc-900' : 'border-white/10 bg-black'} p-8">
 					{#if plan.featured}
 						<div class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-violet-500 px-4 py-0.5 text-xs font-medium text-white">Most popular</div>

@@ -1,7 +1,8 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, type Snippet } from 'svelte';
 	import * as THREE from 'three';
 
+	let { children }: { children?: Snippet } = $props();
 	let containerRef: HTMLDivElement;
 
 	onMount(() => {
@@ -117,8 +118,8 @@
 	});
 </script>
 
-<div bind:this={containerRef} class="fixed inset-0 z-0" />
-<slot />
+<div bind:this={containerRef} class="fixed inset-0 z-0"></div>
+{@render children?.()}
 
 <style>
 	:global(body) {

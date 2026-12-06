@@ -17,8 +17,8 @@ export const actions: Actions = {
 
 		try {
 			await db.insert(waitlist).values({ name, email, phone });
-		} catch (e: any) {
-			if (e.code === '23505') {
+		} catch (e: unknown) {
+			if (typeof e === 'object' && e !== null && (e as { code?: string }).code === '23505') {
 				// PostgreSQL unique constraint violation error code
 				return { success: true, email };
 			}

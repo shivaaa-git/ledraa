@@ -1,17 +1,18 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
+	import type { SubmitFunction } from '@sveltejs/kit';
 	import type { ActionData } from './$types';
 
 	let { form }: { form: ActionData } = $props();
 	let submitting = $state(false);
 
-	function handleEnhance() {
+	const handleEnhance: SubmitFunction = () => {
 		submitting = true;
 		return async ({ update }) => {
 			submitting = false;
 			update();
 		};
-	}
+	};
 </script>
 
 <svelte:head>
