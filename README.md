@@ -32,7 +32,7 @@
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/shiva12140/ledraa.git
+git clone https://github.com/shivaaa-git/ledraa.git
 cd ledraa
 npm install
 ```
@@ -68,4 +68,4 @@ Open **http://localhost:5173** in your browser.
 
 ## 👤 Author
 
-Built by **Shiva** ([shiva12140](https://github.com/shiva12140)).
+Built by **Shiva** ([shivaaa-git](https://github.com/shivaaa-git)).
