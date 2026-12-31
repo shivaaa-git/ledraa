@@ -34,7 +34,7 @@
 					<svg class="w-6 h-6 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
 				</div>
 				<h3 class="text-xl font-semibold text-white mb-2">Audit Reports</h3>
-				<p class="text-gray-400 text-sm leading-relaxed">Reads P&L and Balance Sheet, seamlessly drafts Form 3CD tax audit reports.</p>
+				<p class="text-gray-400 text-sm leading-relaxed">Reads P&L and Balance Sheet data to draft Form 3CD tax audit schedules.</p>
 			</div>
 
 			<!-- Card 4 -->

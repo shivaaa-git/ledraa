@@ -6,7 +6,7 @@
 	<div class="container mx-auto px-4 sm:px-6 max-w-6xl">
 		<div class="text-center mb-16 md:mb-24" use:reveal>
 			<h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">From document to draft in 5 steps.</h2>
-			<p class="text-gray-400 text-lg max-w-2xl mx-auto">A seamless workflow designed around how you already work.</p>
+			<p class="text-gray-400 text-lg max-w-2xl mx-auto">Structured around standard CA filing and notice workflows.</p>
 		</div>
 
 		<div class="relative">

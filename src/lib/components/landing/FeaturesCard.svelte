@@ -48,7 +48,7 @@
 			title: 'Tax Audit Reports (Form 3CD)',
 			docName: 'Form_3CD_Audit.docx',
 			tag: 'Audit',
-			description: 'Reads P&L statements and ledgers to instantly draft comprehensive Form 3CD audit reports.',
+			description: 'Reads P&L statements and ledgers to draft Form 3CD audit schedules.',
 			benefits: [
 				'Ledger Analysis',
 				'Clause 44 Breakdown',
